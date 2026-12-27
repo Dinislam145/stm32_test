@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "name": "STM32F429 (arm-none-eabi)",
+            "compilerPath": "/opt/homebrew/bin/arm-none-eabi-g++",
+            "intelliSenseMode": "linux-gcc-arm",
+            "cStandard": "c17",
+            "cppStandard": "c++20",
+            "includePath": [
+                "${workspaceFolder}/common/inc",
+                "${workspaceFolder}/problems/01_blink/inc"
+            ],
+            "compilerArgs": [
+                "-mcpu=cortex-m4",
+                "-mthumb",
+                "-mfloat-abi=soft",
+                "-fno-exceptions",
+                "-fno-rtti"
+            ],
+            "defines": []
+        }
+    ],
+    "version": 4
+}
